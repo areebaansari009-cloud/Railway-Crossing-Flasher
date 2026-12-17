@@ -14,7 +14,7 @@ This project replicates the alternating red and yellow flashing lights seen at r
 
 ## 👤 Author
 
-**Ayan Ali Khokhar** — Registration No. 714  
+**Ariba Afzal**
 Individual Project — Digital Logic Design (DLD)
 
 ## 🎯 Objectives
